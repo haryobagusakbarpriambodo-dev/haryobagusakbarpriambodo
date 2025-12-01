@@ -1,0 +1,211 @@
+/* Gaya Umum & Pengaturan Font */
+:root {
+    --bg-color: #000000;
+    --primary-color: #6a0dad;
+    --text-color: #ffffff;
+    --card-bg-color: #222222;
+    --main-font: 'Poppins', sans-serif; /* Variabel font utama */
+}
+
+body {
+    /* Terapkan font ke seluruh body */
+    font-family: var(--main-font);
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* Tambahkan line-height untuk keterbacaan yang lebih baik */
+    line-height: 1.6;
+}
+
+/* Atur ketebalan untuk berbagai jenis teks */
+h1, h2, h3 {
+    font-weight: 700; /* Tebal untuk judul */
+}
+
+p, span, a {
+    font-weight: 400; /* Normal untuk teks biasa */
+}
+
+main {
+    width: 100%;
+    max-width: 1200px;
+    box-sizing: border-box;
+    flex-grow: 1;
+}
+
+/* Navigasi */
+header {
+    width: 100%;
+    background-color: var(--primary-color);
+    padding: 1rem 2rem;
+    box-sizing: border-box;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.logo {
+    font-size: 1.2rem;
+    font-weight: bold; /* Akan otomatis menjadi 700 */
+}
+
+.nav-links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 1.5rem;
+}
+
+.nav-links a {
+    color: var(--text-color);
+    text-decoration: none;
+    font-size: 1rem;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #d1c4e9;
+}
+
+/* Gaya Halaman */
+.page {
+    display: none;
+    padding: 3rem 2rem;
+    text-align: center;
+    min-height: 80vh;
+    box-sizing: border-box;
+}
+
+.page.active {
+    display: block;
+}
+
+/* --- Gaya Home Baru --- */
+.home-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+    padding: 0 2rem;
+}
+
+.home-text {
+    text-align: left;
+    max-width: 50%;
+}
+
+.home-text h1 {
+    font-size: 4rem;
+    margin: 0 0 1rem 0;
+    line-height: 1.2;
+}
+
+.home-text p {
+    font-size: 1.5rem;
+    margin: 0;
+    color: #cccccc;
+}
+
+.home-image img {
+    width: 317px;
+    height: 310px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid var(--primary-color);
+}
+
+/* Halaman My Info */
+.profile-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.profile-photo {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid var(--primary-color);
+}
+
+.bio {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    text-align: justify;
+}
+
+/* Halaman Achievement */
+.certificates-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.certificate-item {
+    background-color: var(--card-bg-color);
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+}
+
+.certificate-item:hover {
+    transform: translateY(-10px);
+}
+
+.certificate-item img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
+    margin-bottom: 1rem;
+}
+
+.certificate-item h3 {
+    margin-top: 0;
+    color: var(--primary-color);
+}
+
+/* Halaman Contact */
+.contact-links {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    margin-top: 2rem;
+}
+
+.contact-link {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: var(--text-color);
+    text-decoration: none;
+    font-size: 1.2rem;
+    transition: color 0.3s ease;
+}
+
+.contact-link i {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+}
+
+.contact-link:hover {
+    color: var(--primary-color);
+}
